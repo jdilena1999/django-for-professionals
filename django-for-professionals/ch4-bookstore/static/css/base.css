@@ -1,0 +1,38 @@
+body {
+    height:75rem;
+    padding-top:4.5rem;
+}
+
+h1 {
+    color:#4B5B72;
+}
+
+.logo {
+    height:50px;
+    width:50px;
+}
+.logo:hover {
+    transform: scale(2);
+    /*padding:40px,40px*/
+}
+
+.nav-item:hover {
+    transform:scale(1.10);
+    color:#F6F5F2;
+    
+}
+
+nav {
+    background-color: #5CC2B8;
+    /*background-color: #2F666F;*/
+}
+
+.navbar-dark .navbar-nav .nav-link {
+    color:#0B1B33;
+    font-weight:bold;
+}
+
+.navbar-nav {
+    width: 100%;
+    justify-content: space-around;
+}

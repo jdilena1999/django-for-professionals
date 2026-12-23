@@ -1,0 +1,17 @@
+{% extends "_base.html" %}
+{% load static %}
+
+{% block title %}Meet the Team{% endblock title %}
+
+{% block content %}
+    <h1>Meet The Team!</h1>
+    <!--<img class="logo" src="{% static 'images/logo.png' %}">-->
+    <!--
+    {% if user.is_authenticated %}
+        <p>Hi {{ user.email }}!</p>
+        <p><a href="{% url 'logout' %}">Log Out</a></p>
+    {% else %}
+        <a href="{% url 'login' %}">Log In</a>
+        <a href="{% url 'signup' %}">Sign Up</a>
+    {% endif %}-->
+{% endblock content %}
